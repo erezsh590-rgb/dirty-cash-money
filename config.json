@@ -1,0 +1,14 @@
+{
+ "videos": 3,
+ "times": ["09:00","14:00","20:00"],
+ "model": "gemini-3.5-flash-lite",
+ "voice": "he-IL-AvriNeural",
+ "maxAgeDays": 4,
+ "feeds": [
+  "https://www.sec.gov/news/pressreleases.rss",
+  "https://www.ftc.gov/feeds/press-release.xml",
+  "https://feeds.bbci.co.uk/news/business/rss.xml",
+  "https://www.theguardian.com/business/rss"
+ ],
+ "official": ["sec.gov","ftc.gov","justice.gov"]
+}
